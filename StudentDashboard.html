@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="navbar.css">
+  <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+      body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0066cc, #003366);
+        }
+    .dashboard-container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 20px;
+      margin-top: 45px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: #003366;
+      margin-bottom: 15px;
+    }
+
+    .progress-bar {
+      background: #e6e6e6;
+      border-radius: 30px;
+      height: 15px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .progress {
+      background: linear-gradient(90deg, #0066cc, #003366);
+      height: 100%;
+      width: 70%; /* dynamically set via JS */
+    }
+
+    .backlog-list, .module-list {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .backlog-list li, .module-list li {
+      padding: 8px 10px;
+      background: #f8f9fa;
+      margin-bottom: 8px;
+      border-radius: 8px;
+      color: #333;
+    }
+
+    .highlight {
+      font-size: 2rem;
+      color: #0066cc;
+      text-align: center;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-content">
+      <a href="#" class="logo">Prashikshan</a>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-container">
+    <h1>📊 Student Dashboard</h1>
+
+    <div class="grid">
+      <!-- Progress -->
+      <div class="card">
+        <h2>Learning Progress</h2>
+        <p>Modules Completed: <b>7/10</b></p>
+        <div class="progress-bar"><div class="progress" style="width:70%"></div></div>
+      </div>
+
+      <!-- Credits -->
+      <div class="card">
+        <h2>Credit Score</h2>
+        <div class="highlight">24 / 30</div>
+        <p>Credits Earned</p>
+      </div>
+
+      <!-- Backlogs -->
+      <div class="card">
+        <h2>Pending / Backlogs</h2>
+        <ul class="backlog-list">
+          <li>Data Structures Assignment</li>
+          <li>AI Module Quiz</li>
+          <li>Internship Report Submission</li>
+        </ul>
+      </div>
+
+      <!-- Modules -->
+      <div class="card">
+        <h2>Completed Modules</h2>
+        <ul class="module-list">
+          <li>Web Development Basics</li>
+          <li>Database Management</li>
+          <li>Machine Learning Intro</li>
+          <li>Software Engineering</li>
+        </ul>
+      </div>
+
+      <!-- Certifications -->
+      <div class="card">
+        <h2>Certifications</h2>
+        <ul class="module-list">
+          <li>Python Specialization – Coursera</li>
+          <li>Web Dev Bootcamp – Udemy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
